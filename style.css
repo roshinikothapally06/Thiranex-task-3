@@ -1,0 +1,204 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+
+  font-family:Arial, sans-serif;
+  background:#f3f4f6;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  min-height:100vh;
+
+}
+
+.todo-container{
+
+  width:90%;
+  max-width:500px;
+
+  background:white;
+  padding:30px;
+
+  border-radius:15px;
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+h1{
+
+  text-align:center;
+  margin-bottom:25px;
+  color:#111827;
+
+}
+
+.todo-input{
+
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+
+}
+
+.todo-input input{
+
+  flex:1;
+
+  padding:12px;
+
+  border:1px solid #ccc;
+  border-radius:8px;
+
+  font-size:1rem;
+
+}
+
+.todo-input button{
+
+  padding:12px 18px;
+
+  border:none;
+  background:#2563eb;
+  color:white;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+}
+
+.todo-input button:hover{
+
+  background:#1d4ed8;
+
+}
+
+/* Filter Buttons */
+
+.filters{
+
+  display:flex;
+  justify-content:space-between;
+
+  margin-bottom:20px;
+
+}
+
+.filters button{
+
+  flex:1;
+
+  margin:0 5px;
+
+  padding:10px;
+
+  border:none;
+
+  background:#e5e7eb;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+}
+
+.filters button:hover{
+
+  background:#cbd5e1;
+
+}
+
+/* Task List */
+
+#taskList{
+
+  list-style:none;
+
+}
+
+.task-item{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  background:#f9fafb;
+
+  padding:15px;
+
+  margin-bottom:10px;
+
+  border-radius:10px;
+
+}
+
+.task-item.completed span{
+
+  text-decoration:line-through;
+  color:gray;
+
+}
+
+/* Action Buttons */
+
+.actions{
+
+  display:flex;
+  gap:8px;
+
+}
+
+.actions button{
+
+  border:none;
+  padding:8px 10px;
+
+  border-radius:6px;
+
+  cursor:pointer;
+  color:white;
+
+}
+
+.complete-btn{
+
+  background:#16a34a;
+
+}
+
+.edit-btn{
+
+  background:#f59e0b;
+
+}
+
+.delete-btn{
+
+  background:#dc2626;
+
+}
+
+.complete-btn:hover{
+
+  background:#15803d;
+
+}
+
+.edit-btn:hover{
+
+  background:#d97706;
+
+}
+
+.delete-btn:hover{
+
+  background:#b91c1c;
+
+}
